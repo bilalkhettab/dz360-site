@@ -1,0 +1,5 @@
+title: DZ 360
+description: L'actualité de tous les journaux algériens.
+theme: jekyll-theme-minimal
+lang: fr
+include: [app-ads.txt]
