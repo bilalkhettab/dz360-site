@@ -1,15 +1,15 @@
 ---
-title: DZ 360 Privacy Policy
+title: Newz 213 Privacy Policy
 lang: en
 ---
 
-# DZ 360 Privacy Policy
+# Newz 213 Privacy Policy
 
 *Last updated: 13 November 2026* · [Version française](../privacy.html)
 
-DZ 360 is an iPhone app that gathers the articles published by Algerian newspapers. It is published by Bilal Khettab ("I", "me"). This policy explains what information is processed when you use it, by whom and why.
+Newz 213 is an iPhone app that gathers the articles published by Algerian newspapers. It is published by Bilal Khettab ("I", "me"). This policy explains what information is processed when you use it, by whom and why.
 
-**In short:** DZ 360 has no account and I receive no personal data. Your saved articles and settings stay on your iPhone. The app is free and funded by Google AdMob ads, which process some data according to the choices you make in the app.
+**In short:** Newz 213 has no account and I receive no personal data. Your saved articles and settings stay on your iPhone. The app is free and funded by Google AdMob ads, which process some data according to the choices you make in the app.
 
 ## Data controller
 
@@ -29,7 +29,7 @@ To show the news, the app downloads feeds, article pages and images directly fro
 
 ## Advertising (Google AdMob)
 
-DZ 360 shows ads provided by **Google AdMob**: cards in the feed and in articles, and occasionally a full-screen ad before an article.
+Newz 213 shows ads provided by **Google AdMob**: cards in the feed and in articles, and occasionally a full-screen ad before an article.
 
 To show these ads, measure them and prevent fraud, Google may collect:
 
@@ -59,7 +59,7 @@ If you have chosen in iOS to share analytics with app developers, Apple may send
 
 ## Children
 
-DZ 360 is a general news app and is not directed at children under 13.
+Newz 213 is a general news app and is not directed at children under 13.
 
 ## Your rights
 

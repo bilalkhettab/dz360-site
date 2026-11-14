@@ -1,15 +1,15 @@
 ---
-title: Politique de confidentialité de DZ 360
+title: Politique de confidentialité de Newz 213
 lang: fr
 ---
 
-# Politique de confidentialité de DZ 360
+# Politique de confidentialité de Newz 213
 
 *Dernière mise à jour : 13 novembre 2026* · [English version](en/privacy.html)
 
-DZ 360 est une application iPhone qui rassemble les articles publiés par les journaux algériens. Elle est éditée par Bilal Khettab (« je », « moi »). Cette politique explique quelles informations sont traitées quand vous l'utilisez, par qui et pourquoi.
+Newz 213 est une application iPhone qui rassemble les articles publiés par les journaux algériens. Elle est éditée par Bilal Khettab (« je », « moi »). Cette politique explique quelles informations sont traitées quand vous l'utilisez, par qui et pourquoi.
 
-**En bref :** DZ 360 n'a pas de compte et je ne reçois aucune donnée personnelle. Vos articles enregistrés et vos réglages restent sur votre iPhone. L'application est gratuite et financée par la publicité de Google AdMob, qui traite certaines données selon les choix que vous faites dans l'application.
+**En bref :** Newz 213 n'a pas de compte et je ne reçois aucune donnée personnelle. Vos articles enregistrés et vos réglages restent sur votre iPhone. L'application est gratuite et financée par la publicité de Google AdMob, qui traite certaines données selon les choix que vous faites dans l'application.
 
 ## Responsable du traitement
 
@@ -29,7 +29,7 @@ Pour afficher les actualités, l'application télécharge directement les flux, 
 
 ## La publicité (Google AdMob)
 
-DZ 360 affiche des publicités fournies par **Google AdMob** : des encarts dans le fil et dans les articles, et occasionnellement une publicité plein écran avant un article.
+Newz 213 affiche des publicités fournies par **Google AdMob** : des encarts dans le fil et dans les articles, et occasionnellement une publicité plein écran avant un article.
 
 Pour afficher ces publicités, en mesurer les performances et lutter contre la fraude, Google peut collecter :
 
@@ -59,7 +59,7 @@ Si vous avez accepté dans iOS de partager des données d'analyse avec les déve
 
 ## Enfants
 
-DZ 360 est une application d'information générale qui ne s'adresse pas aux enfants de moins de 13 ans.
+Newz 213 est une application d'information générale qui ne s'adresse pas aux enfants de moins de 13 ans.
 
 ## Vos droits
 

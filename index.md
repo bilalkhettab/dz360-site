@@ -1,8 +1,8 @@
 ---
-title: DZ 360
+title: Newz 213
 ---
 
-# DZ 360
+# Newz 213
 
 L'actualité de tous les journaux algériens, en français et en arabe, dans une seule application iPhone.
 
