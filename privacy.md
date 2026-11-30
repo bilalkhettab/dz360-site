@@ -5,17 +5,17 @@ lang: fr
 
 # Politique de confidentialité de Newz 213
 
-*Dernière mise à jour : 13 novembre 2026* · [English version](en/privacy.html)
+*Dernière mise à jour : 30 novembre 2026* · [English version](en/privacy.html)
 
-Newz 213 est une application iPhone qui rassemble les articles publiés par les journaux algériens. Elle est éditée par Bilal Khettab (« je », « moi »). Cette politique explique quelles informations sont traitées quand vous l'utilisez, par qui et pourquoi.
+Newz 213 est une application pour iPhone et Android qui rassemble les articles publiés par les journaux algériens. Elle est éditée par Bilal Khettab (« je », « moi »). Cette politique explique quelles informations sont traitées quand vous l'utilisez, par qui et pourquoi.
 
-**En bref :** Newz 213 n'a pas de compte et je ne reçois aucune donnée personnelle. Vos articles enregistrés et vos réglages restent sur votre iPhone. L'application est gratuite et financée par la publicité de Google AdMob, qui traite certaines données selon les choix que vous faites dans l'application.
+**En bref :** Newz 213 n'a pas de compte et je ne reçois aucune donnée personnelle. Vos articles enregistrés et vos réglages restent sur votre téléphone. L'application est gratuite et financée par la publicité de Google AdMob, qui traite certaines données selon les choix que vous faites dans l'application.
 
 ## Responsable du traitement
 
 Bilal Khettab · [bilal.khettab@gmail.com](mailto:bilal.khettab@gmail.com)
 
-## Ce que l'application garde sur votre iPhone
+## Ce que l'application garde sur votre téléphone
 
 - **Les articles récents** (titre, résumé, lien, image) des dernières 48 heures, pour afficher le fil rapidement et hors connexion.
 - **Vos articles enregistrés.**
@@ -25,7 +25,7 @@ Ces informations ne quittent pas votre appareil et je n'y ai pas accès. Supprim
 
 ## Les journaux
 
-Pour afficher les actualités, l'application télécharge directement les flux, les pages d'articles et les images depuis les sites des journaux (par exemple TSA, Algérie360, El Khabar, Echorouk). Comme lors de toute visite d'un site web, ces serveurs reçoivent votre adresse IP et des informations techniques sur la requête. Quand vous ouvrez l'article original, il s'affiche dans Safari et la politique de confidentialité du journal s'applique. Les logos et contenus appartiennent à leurs journaux respectifs.
+Pour afficher les actualités, l'application télécharge directement les flux, les pages d'articles et les images depuis les sites des journaux (par exemple TSA, Algérie360, El Khabar, Echorouk). Comme lors de toute visite d'un site web, ces serveurs reçoivent votre adresse IP et des informations techniques sur la requête. Quand vous ouvrez l'article original, il s'affiche dans Safari (iPhone) ou dans un onglet de Chrome (Android) et la politique de confidentialité du journal s'applique. Les logos et contenus appartiennent à leurs journaux respectifs.
 
 ## La publicité (Google AdMob)
 
@@ -33,9 +33,9 @@ Newz 213 affiche des publicités fournies par **Google AdMob** : des encarts dan
 
 Pour afficher ces publicités, en mesurer les performances et lutter contre la fraude, Google peut collecter :
 
-- l'identifiant publicitaire de l'appareil (IDFA), **seulement si vous l'autorisez** ;
+- l'identifiant publicitaire de l'appareil (IDFA sur iPhone, **seulement si vous l'autorisez** ; identifiant publicitaire Google sur Android, voir plus bas) ;
 - l'adresse IP et une localisation approximative qui en est déduite ;
-- des informations sur l'appareil (modèle, version d'iOS, langue) ;
+- des informations sur l'appareil (modèle, version du système, langue) ;
 - les interactions avec les publicités (affichages, appuis).
 
 Google traite ces données selon ses propres règles : [Comment Google utilise les informations des sites et applications partenaires](https://policies.google.com/technologies/partner-sites?hl=fr) et [Règles de confidentialité de Google](https://policies.google.com/privacy?hl=fr).
@@ -55,7 +55,18 @@ La base légale de la publicité personnalisée est votre consentement, que vous
 - Je ne vends ni ne partage aucune donnée vous concernant.
 - Pas d'accès à votre position précise, vos contacts, vos photos, votre appareil photo ou votre micro.
 
-Si vous avez accepté dans iOS de partager des données d'analyse avec les développeurs, Apple peut me transmettre des rapports de plantage anonymes. Vous pouvez désactiver cela dans Réglages › Confidentialité et sécurité › Analyses et améliorations.
+Sur iPhone, si vous avez accepté dans iOS de partager des données d'analyse avec les développeurs, Apple peut me transmettre des rapports de plantage anonymes. Vous pouvez désactiver cela dans Réglages › Confidentialité et sécurité › Analyses et améliorations.
+
+## Sur Android
+
+La version Android fonctionne comme la version iPhone, avec ces différences :
+
+- **Identifiant publicitaire :** Android n'affiche pas de demande de suivi. Google AdMob peut utiliser l'identifiant publicitaire de l'appareil selon votre réponse au formulaire de consentement (en Europe, au Royaume-Uni et en Suisse). Vous pouvez le réinitialiser ou le supprimer dans **Paramètres › Google › Annonces** (ou **Paramètres › Confidentialité › Annonces**, selon le téléphone). Une fois supprimé, il n'est plus partagé.
+- **Choix publicitaires :** comme sur iPhone, dans l'onglet **Sources › Choix de confidentialité publicitaire** (affiché quand la loi l'exige).
+- **Alertes info :** l'application peut vous envoyer une notification quand une grande information est reprise par plusieurs journaux. Pour cela, Android la laisse lire les flux des journaux en arrière-plan, environ toutes les 30 minutes. Le choix de l'information est fait sur votre téléphone : aucun serveur, aucun identifiant de notification, et je ne reçois rien. Android vous demande l'autorisation d'afficher des notifications. Vous pouvez désactiver les alertes dans l'onglet **Sources** ou dans les paramètres de notification d'Android.
+- **Articles originaux :** ils s'ouvrent dans un onglet de Chrome (ou de votre navigateur par défaut), et la politique de confidentialité du journal s'applique.
+- **Sauvegarde :** si la sauvegarde Android est activée sur votre téléphone, vos articles enregistrés et vos réglages peuvent être inclus dans la sauvegarde chiffrée de votre compte Google, comme pour les autres applications. Je n'y ai pas accès.
+- **Rapports de plantage :** si vous avez accepté de partager les données d'utilisation et de diagnostic avec Google, Google Play peut me transmettre des rapports de plantage et de performance anonymes.
 
 ## Enfants
 
