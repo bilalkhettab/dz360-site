@@ -13,7 +13,7 @@ Newz 213 est une application pour iPhone et Android qui rassemble les articles p
 
 ## Responsable du traitement
 
-Bilal Khettab · [bilal.khettab@gmail.com](mailto:bilal.khettab@gmail.com)
+Bilal Khettab · [newz213.app@gmail.com](mailto:newz213.app@gmail.com)
 
 ## Ce que l'application garde sur votre téléphone
 
@@ -74,7 +74,7 @@ Newz 213 est une application d'information générale qui ne s'adresse pas aux e
 
 ## Vos droits
 
-Selon le RGPD et les lois applicables, vous pouvez demander l'accès, la rectification ou la suppression de vos données et vous opposer à leur traitement. Comme je ne détiens aucune donnée vous concernant, ces demandes visent surtout la publicité : utilisez les réglages ci-dessus, ou contactez Google via ses règles de confidentialité. Pour toute question, écrivez-moi à [bilal.khettab@gmail.com](mailto:bilal.khettab@gmail.com). Vous pouvez aussi déposer une réclamation auprès de la CNIL ([cnil.fr](https://www.cnil.fr)) ou de l'autorité de votre pays.
+Selon le RGPD et les lois applicables, vous pouvez demander l'accès, la rectification ou la suppression de vos données et vous opposer à leur traitement. Comme je ne détiens aucune donnée vous concernant, ces demandes visent surtout la publicité : utilisez les réglages ci-dessus, ou contactez Google via ses règles de confidentialité. Pour toute question, écrivez-moi à [newz213.app@gmail.com](mailto:newz213.app@gmail.com). Vous pouvez aussi déposer une réclamation auprès de la CNIL ([cnil.fr](https://www.cnil.fr)) ou de l'autorité de votre pays.
 
 ## Modifications
 

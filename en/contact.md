@@ -11,7 +11,7 @@ Newz 213 (iPhone and Android) is published by **Bilal Khettab**, an independent 
 
 A question, a bug in the app, a wrongly credited article or a newspaper you'd like added? Write to me:
 
-**Email: [bilal.khettab@gmail.com](mailto:bilal.khettab@gmail.com)**
+**Email: [newz213.app@gmail.com](mailto:newz213.app@gmail.com)**
 
 I usually reply within a few days.
 

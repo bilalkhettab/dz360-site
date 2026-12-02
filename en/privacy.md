@@ -13,7 +13,7 @@ Newz 213 is an iPhone and Android app that gathers the articles published by Alg
 
 ## Data controller
 
-Bilal Khettab · [bilal.khettab@gmail.com](mailto:bilal.khettab@gmail.com)
+Bilal Khettab · [newz213.app@gmail.com](mailto:newz213.app@gmail.com)
 
 ## What the app keeps on your phone
 
@@ -74,7 +74,7 @@ Newz 213 is a general news app and is not directed at children under 13.
 
 ## Your rights
 
-Under the GDPR and other applicable laws, you can ask to access, correct or delete your data and object to its processing. Since I hold no data about you, these requests mostly concern advertising: use the settings above, or contact Google through its privacy policy. For any question, email me at [bilal.khettab@gmail.com](mailto:bilal.khettab@gmail.com). You can also complain to the CNIL ([cnil.fr](https://www.cnil.fr)) or the authority in your country.
+Under the GDPR and other applicable laws, you can ask to access, correct or delete your data and object to its processing. Since I hold no data about you, these requests mostly concern advertising: use the settings above, or contact Google through its privacy policy. For any question, email me at [newz213.app@gmail.com](mailto:newz213.app@gmail.com). You can also complain to the CNIL ([cnil.fr](https://www.cnil.fr)) or the authority in your country.
 
 ## Changes
 

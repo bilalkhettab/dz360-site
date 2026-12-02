@@ -14,4 +14,4 @@ Newz 213 est un agrégateur : chaque article indique le journal qui l'a publié 
 ## Contact
 
 Éditeur : Bilal Khettab  
-E-mail : [bilal.khettab@gmail.com](mailto:bilal.khettab@gmail.com)
+E-mail : [newz213.app@gmail.com](mailto:newz213.app@gmail.com)

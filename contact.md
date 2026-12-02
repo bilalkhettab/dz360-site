@@ -11,7 +11,7 @@ Newz 213 (iPhone et Android) est édité par **Bilal Khettab**, développeur ind
 
 Une question, une erreur dans l'application, un article mal attribué ou un journal à ajouter ? Écrivez-moi :
 
-**E-mail : [bilal.khettab@gmail.com](mailto:bilal.khettab@gmail.com)**
+**E-mail : [newz213.app@gmail.com](mailto:newz213.app@gmail.com)**
 
 Je réponds généralement sous quelques jours.
 
